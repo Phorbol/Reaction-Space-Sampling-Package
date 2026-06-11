@@ -1,0 +1,10 @@
+runs/
+__pycache__/
+*.pyc
+*.pyo
+.agents/
+.codex/
+*.egg-info/
+dist/
+.mypy_cache/
+.pytest_cache/
